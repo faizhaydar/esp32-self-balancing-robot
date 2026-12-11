@@ -4,13 +4,11 @@ A two-wheeled robot that balances itself like a person on a Segway, and can be d
 
 ![Platform](https://img.shields.io/badge/platform-ESP32-blue) ![Arduino](https://img.shields.io/badge/Arduino-IDE%202.x-00979D) ![License](https://img.shields.io/badge/license-MIT-green)
 
-<!-- Add a photo or GIF of the robot here, for example:
-![The robot](docs/images/robot.jpg)
--->
-
 <p align="center">
-  <img src="docs/images/phone-control-page.png" width="640" alt="Phone control page: live tilt and motor power, joystick, speed sliders, tuning panel and console">
-  <br><em>The control page the robot serves at 192.168.4.1</em>
+  <img src="docs/images/robot.jpg" height="420" alt="The robot: a three-level 3D-printed body with two 18650 batteries on top and two small wheels">
+  &nbsp;
+  <img src="docs/images/demo.webp" height="420" alt="The robot balancing on a wooden floor and recovering after being pushed by hand">
+  <br><em>Left: the robot. Right: balancing on its own and recovering from pushes (<a href="docs/media/demo.mp4">full 22-second video</a>).</em>
 </p>
 
 ## Features
@@ -20,6 +18,11 @@ A two-wheeled robot that balances itself like a person on a Segway, and can be d
 - **Auto-trim.** While parked, the robot finds its own balance angle and remembers it, so swapping the battery or adding a small load does not require re-tuning by hand.
 - **Live tuning.** Change every controller gain from the browser and run a built-in 15-second "stillness test" to compare settings with numbers instead of guesses.
 - **Safety first.** Motors cut out when the robot falls over, the robot stops if the phone disconnects, and start-up calibration refuses to run while the robot is moving.
+
+<p align="center">
+  <img src="docs/images/phone-control-page.png" width="640" alt="Phone control page: live tilt and motor power, joystick, speed sliders, tuning panel and console">
+  <br><em>The control page the robot serves at 192.168.4.1</em>
+</p>
 
 ## Hardware
 
@@ -32,7 +35,12 @@ A two-wheeled robot that balances itself like a person on a Segway, and can be d
 | 18650 Li-ion cell | 2 | Power (2S, about 7.4 V) |
 | XL4015 buck converter | 1 | Battery to 5 V for the motors |
 | LM2596 buck converter | 1 | Battery to 5 V for the ESP32 |
-| Custom body | 1 | Holds everything, designed and built by the team |
+| 3D-printed body | 1 | Three levels held by four pillars, designed and built by the team |
+
+<p align="center">
+  <img src="docs/images/robot-inside.jpg" width="380" alt="View into the robot from the front: battery holder at the top, a tangle of jumper wires connecting the ESP32, motor driver and buck converters in the middle, and the MPU6050 on the bottom level between the wheels">
+  <br><em>Inside: batteries on top, the ESP32, motor driver and buck converters in the middle, and the MPU6050 on the bottom level near the wheels.</em>
+</p>
 
 Full pin table and power diagram: [docs/WIRING.md](docs/WIRING.md).
 
@@ -120,7 +128,8 @@ esp32-self-balancing-robot/
     ├── WIRING.md                   pins and power
     ├── TUNING.md                   how we tuned it, with data
     ├── JOURNAL.md                  build log: problems and fixes
-    └── images/
+    ├── images/                     photos, demo animation, screenshot
+    └── media/                      full demo video
 ```
 
 ## Team
